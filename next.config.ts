@@ -28,6 +28,12 @@ const nextConfig: NextConfig = {
         hostname: 'taimiyaamjad.github.io',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'images.unsplash.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
