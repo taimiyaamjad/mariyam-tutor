@@ -21,7 +21,7 @@ export function PublicHeader() {
         <div className="mr-4 flex">
           <Link href="/home" className="flex items-center space-x-2">
             <BrainCircuit className="h-6 w-6 text-primary" />
-            <span className="font-bold">Asra</span>
+            <span className="font-bold">Mariyam Zareen</span>
           </Link>
         </div>
         <nav className="flex flex-1 items-center space-x-6">

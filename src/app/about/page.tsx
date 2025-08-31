@@ -20,11 +20,11 @@ export default function AboutPage() {
           <div className="container px-4 md:px-6">
             <div className="flex flex-col items-center justify-center space-y-4 text-center">
               <h1 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-                About Asra
+                About Mariyam Zareen
               </h1>
               <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
                 We believe that education should be personal, engaging, and
-                accessible to everyone. Asra was born from the idea that
+                accessible to everyone. Mariyam Zareen was born from the idea that
                 artificial intelligence can be a powerful tool to unlock human
                 potential.
               </p>
@@ -42,7 +42,7 @@ export default function AboutPage() {
                 Our mission is to create a world where anyone can learn
                 anything. We are committed to building an AI tutor that is not
                 just a source of information, but a true learning companion.
-                Asra adapts to your individual learning style, providing
+                Mariyam Zareen adapts to your individual learning style, providing
                 tailored support and encouragement every step of the way. We
                 aim to make learning more intuitive, effective, and inspiring.
               </p>

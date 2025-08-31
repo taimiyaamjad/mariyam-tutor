@@ -21,10 +21,10 @@ export default function HomePage() {
               <div className="flex flex-col justify-center space-y-4">
                 <div className="space-y-2">
                   <h1 className="text-3xl font-bold tracking-tighter sm:text-5xl xl:text-6xl/none">
-                    Unlock Your Potential with Asra, Your Personal AI Tutor
+                    Unlock Your Potential with Mariyam Zareen, Your Personal AI Tutor
                   </h1>
                   <p className="max-w-[600px] text-muted-foreground md:text-xl">
-                    Asra provides personalized learning paths, interactive
+                    Mariyam Zareen provides personalized learning paths, interactive
                     quizzes, and 24/7 AI chat to help you master any subject.
                   </p>
                 </div>

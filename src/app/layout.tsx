@@ -4,8 +4,8 @@ import { cn } from '@/lib/utils';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Asra - Your Personal AI Tutor',
-  description: 'Asra is a full-stack AI Tutor Bot web application.',
+  title: 'Mariyam Zareen - Your Personal AI Tutor',
+  description: 'Mariyam Zareen is a full-stack AI Tutor Bot web application.',
 };
 
 export default function RootLayout({

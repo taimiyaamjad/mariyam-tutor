@@ -144,7 +144,7 @@ export default function MainLayout({
         <SidebarHeader>
           <div className="flex items-center gap-2">
             <BrainCircuit className="h-8 w-8 text-primary" />
-            <span className="text-lg font-semibold">Asra</span>
+            <span className="text-lg font-semibold">Mariyam Zareen</span>
           </div>
         </SidebarHeader>
         <SidebarContent>
@@ -209,7 +209,7 @@ export default function MainLayout({
           <header className="sticky top-0 z-10 flex h-14 items-center gap-4 border-b bg-background px-4 sm:static sm:h-auto sm:border-0 sm:bg-transparent sm:px-6">
             <div className="flex items-center gap-2 md:hidden">
               <BrainCircuit className="h-6 w-6 text-primary" />
-              <span className="font-bold">Asra</span>
+              <span className="font-bold">Mariyam Zareen</span>
             </div>
             <div className="flex-1" />
             <SidebarTrigger className="sm:hidden" />
